@@ -1,5 +1,4 @@
-// This file uses server-side code.
-'use server';
+// This file contains AI flow definitions.
 
 /**
  * @fileOverview An AI agent that recommends IT services based on user needs.
